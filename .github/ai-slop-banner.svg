@@ -1,94 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 168" width="860" height="168" role="img" aria-label="THIS IS AI SLOP - AI-Generated Experimental Project">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 152" width="860" height="152" role="img" aria-label="THIS IS AI SLOP - AI-Generated Experimental Codebase">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1017"/>
-      <stop offset="50%" stop-color="#141824"/>
-      <stop offset="100%" stop-color="#0D1017"/>
+      <stop offset="0%" stop-color="#090D14"/>
+      <stop offset="50%" stop-color="#0D1420"/>
+      <stop offset="100%" stop-color="#090D14"/>
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B45309"/>
-      <stop offset="25%" stop-color="#F59E0B"/>
-      <stop offset="50%" stop-color="#FDE047"/>
-      <stop offset="75%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#B45309"/>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.15"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.15"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FEF9C3"/>
-      <stop offset="45%" stop-color="#FACC15"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
+    <linearGradient id="iceTitle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
     </linearGradient>
-    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.75"/>
-    </linearGradient>
-    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.20"/>
-      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#090D14" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="hazard" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="10" height="20" fill="#F59E0B"/>
-      <rect x="10" width="10" height="20" fill="#181C26"/>
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.12"/>
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="856" height="164" rx="16"/>
-    </clipPath>
   </defs>
 
-  <!-- Main Card -->
-  <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="856" height="164" fill="url(#bgGrad)"/>
-    <rect x="2" y="8" width="856" height="152" fill="url(#dots)"/>
-    <ellipse cx="430" cy="84" rx="340" ry="72" fill="url(#centerGlow)"/>
-    <!-- Top and bottom hazard stripes -->
-    <rect x="2" y="2" width="856" height="6" fill="url(#hazard)" opacity="0.9"/>
-    <rect x="2" y="160" width="856" height="6" fill="url(#hazard)" opacity="0.9"/>
+  <!-- Base Surface (Sharp 0px Corners) -->
+  <rect x="0" y="0" width="860" height="152" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="860" height="122" fill="url(#techGrid)"/>
+  <rect x="0" y="0" width="860" height="122" fill="url(#topGlow)"/>
+
+  <!-- Top Razor Accent Bar -->
+  <rect x="0" y="0" width="860" height="2" fill="url(#topAccent)"/>
+
+  <!-- Outer Precision Frame -->
+  <rect x="0.5" y="0.5" width="859" height="151" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Sharp Corner Reticle Ticks -->
+  <g stroke="#38BDF8" stroke-width="1.5" fill="none">
+    <path d="M 0.5 14 L 0.5 0.5 L 14 0.5"/>
+    <path d="M 846 0.5 L 859.5 0.5 L 859.5 14"/>
+    <path d="M 0.5 138 L 0.5 151.5 L 14 151.5"/>
+    <path d="M 846 151.5 L 859.5 151.5 L 859.5 138"/>
   </g>
 
-  <!-- Outer & inner borders -->
-  <rect x="2" y="2" width="856" height="164" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
-  <rect x="8" y="12" width="844" height="144" rx="10" fill="none" stroke="#334155" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Telemetry Header Row -->
+  <text x="18" y="23" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#475569">DISCLOSURE // 00</text>
+  <text x="842" y="23" text-anchor="end" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#475569">MODE // UNVERIFIED</text>
 
-  <!-- Corner brackets -->
-  <g stroke="#F59E0B" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.75">
-    <path d="M 24 38 L 24 24 L 38 24"/>
-    <path d="M 24 130 L 24 144 L 38 144"/>
-    <path d="M 836 38 L 836 24 L 822 24"/>
-    <path d="M 836 130 L 836 144 L 822 144"/>
-  </g>
+  <!-- Centered Sharp Tag -->
+  <rect x="334" y="13" width="192" height="19" fill="#0EA5E9" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+  <rect x="334" y="13" width="3" height="19" fill="#38BDF8"/>
+  <text x="431" y="26" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="2.2" fill="#7DD3FC">AI-GENERATED ARTIFACT</text>
 
-  <!-- Top notice pill -->
-  <rect x="300" y="22" width="260" height="23" rx="11.5" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
-  <text x="430" y="37.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#FDE68A">NOTICE &#183; AI-GENERATED</text>
+  <!-- Main Headline -->
+  <text x="430" y="75" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="6.5" fill="url(#iceTitle)">THIS IS AI SLOP</text>
 
-  <!-- Flanking decorative lines and diamonds -->
-  <line x1="92" y1="77" x2="188" y2="77" stroke="url(#lineLeft)" stroke-width="1.5"/>
-  <polygon points="196,72 201,77 196,82 191,77" fill="#F59E0B"/>
-  <polygon points="664,72 669,77 664,82 659,77" fill="#F59E0B"/>
-  <line x1="672" y1="77" x2="768" y2="77" stroke="url(#lineRight)" stroke-width="1.5"/>
+  <!-- Clean Technical Subtitle -->
+  <text x="430" y="102" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" letter-spacing="0.4" fill="#94A3B8">Generated largely or entirely by AI &#183; Experimental codebase &#183; Provided as-is without warranty</text>
 
-  <!-- Hero Title -->
-  <text x="430" y="89" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="4" fill="url(#titleGrad)">THIS IS AI SLOP</text>
+  <!-- Bottom Metadata Strip -->
+  <rect x="1" y="122" width="858" height="29" fill="#05080E" fill-opacity="0.7"/>
+  <line x1="0.5" y1="122" x2="859.5" y2="122" stroke="#1E293B" stroke-width="1"/>
+  <line x1="286.5" y1="122" x2="286.5" y2="151.5" stroke="#1E293B" stroke-width="1"/>
+  <line x1="573.5" y1="122" x2="573.5" y2="151.5" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Subtitle -->
-  <text x="430" y="116" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1">Built largely or entirely by AI &#8212; experimental slop, use at your own discretion.</text>
-
-  <!-- Bottom micro-badges -->
-  <g font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.1">
-    <rect x="245" y="130" width="126" height="20" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1"/>
-    <text x="308" y="143.5" text-anchor="middle" fill="#FBBF24">100% AI SLOP</text>
-
-    <rect x="383" y="130" width="94" height="20" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1"/>
-    <text x="430" y="143.5" text-anchor="middle" fill="#E2E8F0">EXPERIMENTAL</text>
-
-    <rect x="489" y="130" width="126" height="20" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1"/>
-    <text x="552" y="143.5" text-anchor="middle" fill="#FBBF24">NO WARRANTY</text>
+  <g font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4">
+    <text x="143" y="140" text-anchor="middle"><tspan fill="#64748B">ORIGIN // </tspan><tspan fill="#E2E8F0">AI-SYNTHESIZED</tspan></text>
+    <text x="430" y="140" text-anchor="middle"><tspan fill="#64748B">STATUS // </tspan><tspan fill="#38BDF8">EXPERIMENTAL</tspan></text>
+    <text x="716" y="140" text-anchor="middle"><tspan fill="#64748B">WARRANTY // </tspan><tspan fill="#E2E8F0">NONE</tspan></text>
   </g>
 </svg>

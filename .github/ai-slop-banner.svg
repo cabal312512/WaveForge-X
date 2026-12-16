@@ -1,74 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 152" width="860" height="152" role="img" aria-label="THIS IS AI SLOP - AI-Generated Experimental Codebase">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 112" width="860" height="112" role="img" aria-label="THIS IS AI SLOP">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D14"/>
-      <stop offset="50%" stop-color="#0D1420"/>
-      <stop offset="100%" stop-color="#090D14"/>
-    </linearGradient>
-    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.15"/>
-      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.15"/>
-    </linearGradient>
-    <linearGradient id="iceTitle" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#BAE6FD"/>
-    </linearGradient>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="60%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#090D14" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D0D7DE" stroke-opacity="0.4" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <!-- Base Surface (Sharp 0px Corners) -->
-  <rect x="0" y="0" width="860" height="152" fill="url(#bgGrad)"/>
-  <rect x="0" y="0" width="860" height="122" fill="url(#techGrid)"/>
-  <rect x="0" y="0" width="860" height="122" fill="url(#topGlow)"/>
+  <!-- GitHub Light Native Surface (0px corners) -->
+  <rect x="0" y="0" width="860" height="112" fill="#F6F8FA"/>
+  <rect x="0" y="0" width="860" height="112" fill="url(#gridLight)"/>
 
-  <!-- Top Razor Accent Bar -->
-  <rect x="0" y="0" width="860" height="2" fill="url(#topAccent)"/>
+  <!-- Crisp GitHub Border -->
+  <rect x="0.5" y="0.5" width="859" height="111" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 
-  <!-- Outer Precision Frame -->
-  <rect x="0.5" y="0.5" width="859" height="151" fill="none" stroke="#1E293B" stroke-width="1"/>
+  <!-- Minimal Red Edge Accents -->
+  <rect x="0" y="0" width="3" height="112" fill="#CF222E"/>
+  <rect x="857" y="0" width="3" height="112" fill="#CF222E"/>
 
-  <!-- Sharp Corner Reticle Ticks -->
-  <g stroke="#38BDF8" stroke-width="1.5" fill="none">
-    <path d="M 0.5 14 L 0.5 0.5 L 14 0.5"/>
-    <path d="M 846 0.5 L 859.5 0.5 L 859.5 14"/>
-    <path d="M 0.5 138 L 0.5 151.5 L 14 151.5"/>
-    <path d="M 846 151.5 L 859.5 151.5 L 859.5 138"/>
-  </g>
+  <!-- Subtle Horizontal Hairlines & Red Squares -->
+  <line x1="44" y1="56" x2="140" y2="56" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="148" y="54" width="4" height="4" fill="#CF222E"/>
+  <rect x="708" y="54" width="4" height="4" fill="#CF222E"/>
+  <line x1="720" y1="56" x2="816" y2="56" stroke="#D0D7DE" stroke-width="1"/>
 
-  <!-- Telemetry Header Row -->
-  <text x="18" y="23" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#475569">DISCLOSURE // 00</text>
-  <text x="842" y="23" text-anchor="end" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#475569">MODE // UNVERIFIED</text>
-
-  <!-- Centered Sharp Tag -->
-  <rect x="334" y="13" width="192" height="19" fill="#0EA5E9" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
-  <rect x="334" y="13" width="3" height="19" fill="#38BDF8"/>
-  <text x="431" y="26" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="2.2" fill="#7DD3FC">AI-GENERATED ARTIFACT</text>
-
-  <!-- Main Headline -->
-  <text x="430" y="75" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="6.5" fill="url(#iceTitle)">THIS IS AI SLOP</text>
-
-  <!-- Clean Technical Subtitle -->
-  <text x="430" y="102" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" letter-spacing="0.4" fill="#94A3B8">Generated largely or entirely by AI &#183; Experimental codebase &#183; Provided as-is without warranty</text>
-
-  <!-- Bottom Metadata Strip -->
-  <rect x="1" y="122" width="858" height="29" fill="#05080E" fill-opacity="0.7"/>
-  <line x1="0.5" y1="122" x2="859.5" y2="122" stroke="#1E293B" stroke-width="1"/>
-  <line x1="286.5" y1="122" x2="286.5" y2="151.5" stroke="#1E293B" stroke-width="1"/>
-  <line x1="573.5" y1="122" x2="573.5" y2="151.5" stroke="#1E293B" stroke-width="1"/>
-
-  <g font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4">
-    <text x="143" y="140" text-anchor="middle"><tspan fill="#64748B">ORIGIN // </tspan><tspan fill="#E2E8F0">AI-SYNTHESIZED</tspan></text>
-    <text x="430" y="140" text-anchor="middle"><tspan fill="#64748B">STATUS // </tspan><tspan fill="#38BDF8">EXPERIMENTAL</tspan></text>
-    <text x="716" y="140" text-anchor="middle"><tspan fill="#64748B">WARRANTY // </tspan><tspan fill="#E2E8F0">NONE</tspan></text>
-  </g>
+  <!-- Large Centered Headline -->
+  <text x="430" y="71" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="5"><tspan fill="#1F2328">THIS IS </tspan><tspan fill="#CF222E">AI SLOP</tspan></text>
 </svg>

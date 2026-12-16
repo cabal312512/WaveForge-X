@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="1000" height="184" role="img" aria-label="THIS IS AI SLOP">
+  <defs>
+    <!-- Ultra-fine 45-degree copperplate hatching: Slate (~21% ink density) -->
+    <pattern id="hatchSlate" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="2.8" stroke="#6E7781" stroke-width="0.6" stroke-opacity="0.72"/>
+    </pattern>
+    <!-- Ultra-fine 45-degree copperplate hatching: Muted Crimson (~22% ink density) -->
+    <pattern id="hatchRed" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="2.8" stroke="#C23636" stroke-width="0.62" stroke-opacity="0.72"/>
+    </pattern>
+    <!-- Whisper-faint proof-sheet micro-dot paper field -->
+    <pattern id="microDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="0.8" height="0.8" fill="#9AA3AE" fill-opacity="0.34"/>
+    </pattern>
+
+    <!-- 4-Way Reusable Printmaker Crop Mark & Corner Registration Unit (Top-Left Origin) -->
+    <g id="cropCorner">
+      <!-- Outer print crop marks (non-touching classic proof-sheet gap) -->
+      <path d="M0.5,24 H18 M24,0.5 V18" fill="none" stroke="#8C959F" stroke-width="0.85"/>
+      <!-- Precision inner corner square reticle -->
+      <path d="M24,24 H42 M24,24 V42" fill="none" stroke="#57606A" stroke-width="1"/>
+      <rect x="11" y="11" width="5" height="5" fill="none" stroke="#B8C0C8" stroke-width="0.65"/>
+      <!-- Minimal restrained red registration dot at crop intersection -->
+      <rect x="12.75" y="12.75" width="1.5" height="1.5" fill="#C23636"/>
+    </g>
+  </defs>
+
+  <!-- 100% Transparent Background: Whisper-faint inner proof-sheet micro-dot field -->
+  <rect x="24" y="24" width="952" height="136" fill="url(#microDots)"/>
+
+  <!-- Multi-Level Precision Rectilinear Frame (Strictly 0px Rounded Corners) -->
+  <g fill="none">
+    <rect x="24.5" y="24.5" width="951" height="135" stroke="#B8C0C8" stroke-width="0.85"/>
+    <rect x="30.5" y="30.5" width="939" height="123" stroke="#D0D7DE" stroke-width="0.6"/>
+  </g>
+
+  <!-- 4-Way Mirrored Printmaker Crop Marks -->
+  <use href="#cropCorner"/>
+  <use href="#cropCorner" transform="translate(1000,0) scale(-1,1)"/>
+  <use href="#cropCorner" transform="translate(0,184) scale(1,-1)"/>
+  <use href="#cropCorner" transform="translate(1000,184) scale(-1,-1)"/>
+
+  <!-- Subtle Edge Calibration Ticks (Compiled Compound Paths) -->
+  <g fill="none">
+    <path d="M70,24v2.5M80,24v2.5M90,24v2.5M100,24v2.5M120,24v2.5M130,24v2.5M140,24v2.5M150,24v2.5M170,24v2.5M180,24v2.5M190,24v2.5M200,24v2.5M220,24v2.5M230,24v2.5M240,24v2.5M250,24v2.5M270,24v2.5M280,24v2.5M290,24v2.5M300,24v2.5M320,24v2.5M330,24v2.5M340,24v2.5M350,24v2.5M370,24v2.5M380,24v2.5M390,24v2.5M400,24v2.5M420,24v2.5M430,24v2.5M440,24v2.5M450,24v2.5M470,24v2.5M480,24v2.5M490,24v2.5M500,24v2.5M520,24v2.5M530,24v2.5M540,24v2.5M550,24v2.5M570,24v2.5M580,24v2.5M590,24v2.5M600,24v2.5M620,24v2.5M630,24v2.5M640,24v2.5M650,24v2.5M670,24v2.5M680,24v2.5M690,24v2.5M700,24v2.5M720,24v2.5M730,24v2.5M740,24v2.5M750,24v2.5M770,24v2.5M780,24v2.5M790,24v2.5M800,24v2.5M820,24v2.5M830,24v2.5M840,24v2.5M850,24v2.5M870,24v2.5M880,24v2.5M890,24v2.5M900,24v2.5M920,24v2.5M930,24v2.5M940,24v2.5M70,160v-2.5M80,160v-2.5M90,160v-2.5M100,160v-2.5M120,160v-2.5M130,160v-2.5M140,160v-2.5M150,160v-2.5M170,160v-2.5M180,160v-2.5M190,160v-2.5M200,160v-2.5M220,160v-2.5M230,160v-2.5M240,160v-2.5M250,160v-2.5M270,160v-2.5M280,160v-2.5M290,160v-2.5M300,160v-2.5M320,160v-2.5M330,160v-2.5M340,160v-2.5M350,160v-2.5M370,160v-2.5M380,160v-2.5M390,160v-2.5M400,160v-2.5M420,160v-2.5M430,160v-2.5M440,160v-2.5M450,160v-2.5M470,160v-2.5M480,160v-2.5M490,160v-2.5M500,160v-2.5M520,160v-2.5M530,160v-2.5M540,160v-2.5M550,160v-2.5M570,160v-2.5M580,160v-2.5M590,160v-2.5M600,160v-2.5M620,160v-2.5M630,160v-2.5M640,160v-2.5M650,160v-2.5M670,160v-2.5M680,160v-2.5M690,160v-2.5M700,160v-2.5M720,160v-2.5M730,160v-2.5M740,160v-2.5M750,160v-2.5M770,160v-2.5M780,160v-2.5M790,160v-2.5M800,160v-2.5M820,160v-2.5M830,160v-2.5M840,160v-2.5M850,160v-2.5M870,160v-2.5M880,160v-2.5M890,160v-2.5M900,160v-2.5M920,160v-2.5M930,160v-2.5M940,160v-2.5" stroke="#C8CFD6" stroke-width="0.55"/>
+    <path d="M60,24v5.5M110,24v5.5M160,24v5.5M210,24v5.5M260,24v5.5M310,24v5.5M360,24v5.5M410,24v5.5M460,24v5.5M510,24v5.5M560,24v5.5M610,24v5.5M660,24v5.5M710,24v5.5M760,24v5.5M810,24v5.5M860,24v5.5M910,24v5.5M60,160v-5.5M110,160v-5.5M160,160v-5.5M210,160v-5.5M260,160v-5.5M310,160v-5.5M360,160v-5.5M410,160v-5.5M460,160v-5.5M510,160v-5.5M560,160v-5.5M610,160v-5.5M660,160v-5.5M710,160v-5.5M760,160v-5.5M810,160v-5.5M860,160v-5.5M910,160v-5.5" stroke="#9AA3AE" stroke-width="0.75"/>
+  </g>
+
+  <!-- Center Vertical Registration Hairlines (Top & Bottom Axis) -->
+  <g fill="none">
+    <path d="M500,10 V36 M500,148 V174" stroke="#8C959F" stroke-width="0.75"/>
+    <path d="M486,24.5 H514 M486,159.5 H514" stroke="#57606A" stroke-width="0.9"/>
+    <rect x="499" y="22.5" width="2" height="4" fill="#C23636"/>
+    <rect x="499" y="157.5" width="2" height="4" fill="#C23636"/>
+  </g>
+
+  <!-- Typographic Construction Guides (Cap-Height, Baseline, Word Boundaries) -->
+  <g fill="none">
+    <path d="M42,60 H170.5 M836.5,60 H958 M42,124 H170.5 M836.5,124 H958 M42,92 H162.5 M844.5,92 H958" stroke="#C8CFD6" stroke-width="0.65"/>
+    <path d="M170.5,60 H836.5 M170.5,124 H836.5" stroke="#C8CFD6" stroke-width="0.5" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+    <path d="M180.5,34 V54 M180.5,130 V150M369,34 V54 M369,130 V150M401,34 V54 M401,130 V150M478.5,34 V54 M478.5,130 V150M510.5,34 V54 M510.5,130 V150M592,34 V54 M592,130 V150M624,34 V54 M624,130 V150M826.5,34 V54 M826.5,130 V150" stroke="#C8CFD6" stroke-width="0.55" stroke-dasharray="1.5 2.5"/>
+    <path d="M177.5,60 H183.5 M180.5,57 V63M177.5,124 H183.5 M180.5,121 V127M366,60 H372 M369,57 V63M366,124 H372 M369,121 V127M398,60 H404 M401,57 V63M398,124 H404 M401,121 V127M475.5,60 H481.5 M478.5,57 V63M475.5,124 H481.5 M478.5,121 V127M507.5,60 H513.5 M510.5,57 V63M507.5,124 H513.5 M510.5,121 V127M589,60 H595 M592,57 V63M589,124 H595 M592,121 V127M621,60 H627 M624,57 V63M621,124 H627 M624,121 V127M823.5,60 H829.5 M826.5,57 V63M823.5,124 H829.5 M826.5,121 V127" stroke="#8C959F" stroke-width="0.7"/>
+  </g>
+
+  <!-- Monumental Bespoke Engraved Display Typography: "THIS IS AI SLOP" -->
+  <g transform="translate(180.5, 60)">
+    <!-- Layer 1: Subtle Offset Press-Impression Hairline -->
+    <g transform="translate(2, 2)" fill="none" stroke-width="0.65" stroke-linejoin="miter">
+      <path transform="translate(0,0)" d="M0,0 H44 V10.5 H27.25 V64 H16.75 V10.5 H0 Z" stroke="#C8CFD6"/>
+      <path transform="translate(55.5,0)" d="M0,0 H10.5 V26.75 H33.5 V0 H44 V64 H33.5 V37.25 H10.5 V64 H0 Z" stroke="#C8CFD6"/>
+      <path transform="translate(111,0)" d="M0,0 H24 V9.5 H17.25 V54.5 H24 V64 H0 V54.5 H6.75 V9.5 H0 Z" stroke="#C8CFD6"/>
+      <path transform="translate(146.5,0)" d="M5.5,0 H42 V10.5 H10.5 V26.5 H36.5 L42,32 V58.5 L36.5,64 H0 V53.5 H31.5 V37 H5.5 L0,31.5 V5.5 Z" stroke="#C8CFD6"/>
+      <path transform="translate(220.5,0)" d="M0,0 H24 V9.5 H17.25 V54.5 H24 V64 H0 V54.5 H6.75 V9.5 H0 Z" stroke="#C8CFD6"/>
+      <path transform="translate(256,0)" d="M5.5,0 H42 V10.5 H10.5 V26.5 H36.5 L42,32 V58.5 L36.5,64 H0 V53.5 H31.5 V37 H5.5 L0,31.5 V5.5 Z" stroke="#C8CFD6"/>
+      <path transform="translate(330,0)" d="M8,0 H38 L46,10 V64 H35.5 V42 H10.5 V64 H0 V10 Z M10.5,13.5 V31.5 H35.5 V13.5 L32.5,10.5 H13.5 Z" stroke="#DFB4B4"/>
+      <path transform="translate(387.5,0)" d="M0,0 H24 V9.5 H17.25 V54.5 H24 V64 H0 V54.5 H6.75 V9.5 H0 Z" stroke="#DFB4B4"/>
+      <path transform="translate(443.5,0)" d="M5.5,0 H42 V10.5 H10.5 V26.5 H36.5 L42,32 V58.5 L36.5,64 H0 V53.5 H31.5 V37 H5.5 L0,31.5 V5.5 Z" stroke="#DFB4B4"/>
+      <path transform="translate(497,0)" d="M0,0 H10.5 V53.5 H38 V64 H0 Z" stroke="#DFB4B4"/>
+      <path transform="translate(546.5,0)" d="M7.5,0 H38.5 L46,7.5 V56.5 L38.5,64 H7.5 L0,56.5 V7.5 Z M12.5,10.5 H33.5 L35.5,12.5 V51.5 L33.5,53.5 H12.5 L10.5,51.5 V12.5 Z" stroke="#DFB4B4"/>
+      <path transform="translate(604,0)" d="M0,0 H35.5 L42,6.5 V31 L35.5,37.5 H10.5 V64 H0 Z M10.5,10.5 H30 L31.5,12 V25.5 L30,27 H10.5 Z" stroke="#DFB4B4"/>
+    </g>
+    <!-- Layer 2: Airy 45-Degree Hatched Body + Crisp Outer Contour -->
+    <g fill-rule="evenodd" stroke-width="1.25" stroke-linejoin="miter">
+      <path transform="translate(0,0)" d="M0,0 H44 V10.5 H27.25 V64 H16.75 V10.5 H0 Z" fill="url(#hatchSlate)" stroke="#4B535D"/>
+      <path transform="translate(55.5,0)" d="M0,0 H10.5 V26.75 H33.5 V0 H44 V64 H33.5 V37.25 H10.5 V64 H0 Z" fill="url(#hatchSlate)" stroke="#4B535D"/>
+      <path transform="translate(111,0)" d="M0,0 H24 V9.5 H17.25 V54.5 H24 V64 H0 V54.5 H6.75 V9.5 H0 Z" fill="url(#hatchSlate)" stroke="#4B535D"/>
+      <path transform="translate(146.5,0)" d="M5.5,0 H42 V10.5 H10.5 V26.5 H36.5 L42,32 V58.5 L36.5,64 H0 V53.5 H31.5 V37 H5.5 L0,31.5 V5.5 Z" fill="url(#hatchSlate)" stroke="#4B535D"/>
+      <path transform="translate(220.5,0)" d="M0,0 H24 V9.5 H17.25 V54.5 H24 V64 H0 V54.5 H6.75 V9.5 H0 Z" fill="url(#hatchSlate)" stroke="#4B535D"/>
+      <path transform="translate(256,0)" d="M5.5,0 H42 V10.5 H10.5 V26.5 H36.5 L42,32 V58.5 L36.5,64 H0 V53.5 H31.5 V37 H5.5 L0,31.5 V5.5 Z" fill="url(#hatchSlate)" stroke="#4B535D"/>
+      <path transform="translate(330,0)" d="M8,0 H38 L46,10 V64 H35.5 V42 H10.5 V64 H0 V10 Z M10.5,13.5 V31.5 H35.5 V13.5 L32.5,10.5 H13.5 Z" fill="url(#hatchRed)" stroke="#C23636"/>
+      <path transform="translate(387.5,0)" d="M0,0 H24 V9.5 H17.25 V54.5 H24 V64 H0 V54.5 H6.75 V9.5 H0 Z" fill="url(#hatchRed)" stroke="#C23636"/>
+      <path transform="translate(443.5,0)" d="M5.5,0 H42 V10.5 H10.5 V26.5 H36.5 L42,32 V58.5 L36.5,64 H0 V53.5 H31.5 V37 H5.5 L0,31.5 V5.5 Z" fill="url(#hatchRed)" stroke="#C23636"/>
+      <path transform="translate(497,0)" d="M0,0 H10.5 V53.5 H38 V64 H0 Z" fill="url(#hatchRed)" stroke="#C23636"/>
+      <path transform="translate(546.5,0)" d="M7.5,0 H38.5 L46,7.5 V56.5 L38.5,64 H7.5 L0,56.5 V7.5 Z M12.5,10.5 H33.5 L35.5,12.5 V51.5 L33.5,53.5 H12.5 L10.5,51.5 V12.5 Z" fill="url(#hatchRed)" stroke="#C23636"/>
+      <path transform="translate(604,0)" d="M0,0 H35.5 L42,6.5 V31 L35.5,37.5 H10.5 V64 H0 Z M10.5,10.5 H30 L31.5,12 V25.5 L30,27 H10.5 Z" fill="url(#hatchRed)" stroke="#C23636"/>
+    </g>
+    <!-- Layer 3: Precision Inner Engraved Inline -->
+    <g fill="none" stroke-width="0.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path transform="translate(0,0)" d="M3.5,5.25 H40.5 M22,5.25 V60.5" stroke="#76808C" stroke-opacity="0.82"/>
+      <path transform="translate(55.5,0)" d="M5.25,3.5 V60.5 M38.75,3.5 V60.5 M5.25,32 H38.75" stroke="#76808C" stroke-opacity="0.82"/>
+      <path transform="translate(111,0)" d="M3.5,4.75 H20.5 M3.5,59.25 H20.5 M12,4.75 V59.25" stroke="#76808C" stroke-opacity="0.82"/>
+      <path transform="translate(146.5,0)" d="M38.5,5.25 H7.5 L5.25,7.5 V29.5 L7.5,31.75 H34.5 L36.75,34 V56.5 L34.5,58.75 H3.5" stroke="#76808C" stroke-opacity="0.82"/>
+      <path transform="translate(220.5,0)" d="M3.5,4.75 H20.5 M3.5,59.25 H20.5 M12,4.75 V59.25" stroke="#76808C" stroke-opacity="0.82"/>
+      <path transform="translate(256,0)" d="M38.5,5.25 H7.5 L5.25,7.5 V29.5 L7.5,31.75 H34.5 L36.75,34 V56.5 L34.5,58.75 H3.5" stroke="#76808C" stroke-opacity="0.82"/>
+      <path transform="translate(330,0)" d="M5.25,60.5 V12 L10.75,5.25 H35.25 L40.75,12 V60.5 M5.25,36.75 H40.75" stroke="#D15555" stroke-opacity="0.82"/>
+      <path transform="translate(387.5,0)" d="M3.5,4.75 H20.5 M3.5,59.25 H20.5 M12,4.75 V59.25" stroke="#D15555" stroke-opacity="0.82"/>
+      <path transform="translate(443.5,0)" d="M38.5,5.25 H7.5 L5.25,7.5 V29.5 L7.5,31.75 H34.5 L36.75,34 V56.5 L34.5,58.75 H3.5" stroke="#D15555" stroke-opacity="0.82"/>
+      <path transform="translate(497,0)" d="M5.25,3.5 V58.75 H34.5" stroke="#D15555" stroke-opacity="0.82"/>
+      <path transform="translate(546.5,0)" d="M10,5.25 H36 L40.75,10 V54 L36,58.75 H10 L5.25,54 V10 Z" stroke="#D15555" stroke-opacity="0.82"/>
+      <path transform="translate(604,0)" d="M5.25,60.5 V5.25 H33 L36.75,9 V28.5 L33,32.25 H5.25" stroke="#D15555" stroke-opacity="0.82"/>
+    </g>
+  </g>
+</svg>

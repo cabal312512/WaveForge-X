@@ -1,3 +1,9 @@
+<div align="center">
+  <img src=".github/ai-slop-banner.svg" alt="THIS IS AI SLOP — Built largely or entirely by AI" width="780">
+</div>
+
+---
+
 <p align="center"><img src="docs/assets/wordmark.svg" width="560" alt="WaveForge-X"></p>
 
 <p align="center">Waveform adaptation, iterative receivers and reusable computation</p>

@@ -1,5 +1,9 @@
 <div align="center">
-  <img src=".github/ai-slop-banner.svg" alt="THIS IS AI SLOP — Built largely or entirely by AI" width="780">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/ai-slop-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/ai-slop-banner.svg">
+    <img src=".github/ai-slop-banner.svg" alt="THIS IS AI SLOP" width="780">
+  </picture>
 </div>
 
 ---
